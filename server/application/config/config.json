@@ -1,0 +1,6 @@
+{
+  "appName": "Temple Pass API",
+  "port": 5000,
+  "jwtSecret": "mySuperSecretKey",
+  "jwtExpiry": "1h"
+}

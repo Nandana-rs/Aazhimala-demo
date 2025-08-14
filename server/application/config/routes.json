@@ -1,0 +1,40 @@
+{
+  "POST /api/auth/login": "auth.controllers@login",
+
+  "GET /api/users": "users.controller@getUsers",
+  "POST /api/users": "users.controller@addUser",
+  "PUT /api/users/:id": "users.controller@updateUser",
+  "DELETE /api/users/:id": "users.controller@deleteUser",
+
+  "GET /api/passes": "passes.controller@getPasses",
+  "POST /api/passes": "passes.controller@addPass",
+  "PUT /api/passes/:id": "passes.controller@updatePass",
+  "DELETE /api/passes/:id": "passes.controller@deletePass",
+
+  
+  "GET /api/payments": "payment.controller@getPaymentMethods",
+  "POST /api/payments": "payment.controller@createPaymentMethod",
+  "PUT /api/payments/:id": "payment.controller@updatePaymentMethod",
+  "DELETE /api/payments/:id": "payment.controller@deletePaymentMethod",
+
+
+  "GET /api/tickets": "tickets.controller@getTickets",
+  "GET /api/tickets/:id": "tickets.controller@getTicketById",
+  "POST /api/tickets": "tickets.controller@createTicket",
+  "PUT /api/tickets/:id": "tickets.controller@updateTicket",
+  "DELETE /api/tickets/:id": "tickets.controller@deleteTicket",
+
+
+
+  "GET /api/ticketpayments": "ticketpayment.controller@getAllTicketPayments",
+  "GET /api/ticketpayments/:id": "ticketpayment.controller@getTicketPaymentById",
+  "POST /api/ticketpayments": "ticketpayment.controller@createTicketPayment",
+  "PUT /api/ticketpayments/:id": "ticketpayment.controller@updateTicketPayment",
+  "DELETE /api/ticketpayments/:id": "ticketpayment.controller@deleteTicketPayment"
+
+
+
+
+}
+
+
